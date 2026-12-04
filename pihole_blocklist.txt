@@ -117,3 +117,4 @@
 0.0.0.0 dai.google.com
 0.0.0.0 ssl.p.jwpcdn.com
 0.0.0.0 mssl.fwmrm.net
+0.0.0.0 api.mixpanel.com
