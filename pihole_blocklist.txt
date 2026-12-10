@@ -250,9 +250,15 @@
 0.0.0.0 cdn.matomo.cloud
 0.0.0.0 matomo.cloud
 0.0.0.0 analytics.facebook.com
-
-
-
-
-
+0.0.0.0 adfstat.yandex.ru
+0.0.0.0 afs.googlesyndication.com
+0.0.0.0 analytics.yahoo.com
+0.0.0.0 udcm.yahoo.com
+0.0.0.0 partnerads.ysm.yahoo.com
+0.0.0.0 odb.outbrain.com
+0.0.0.0 google-analytics.com
+0.0.0.0 identify.hotjar.com
+0.0.0.0 prod.uidapi.com
+0.0.0.0 track.customer.io
+0.0.0.0 track.customer.io/events
 
