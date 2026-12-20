@@ -115,4 +115,17 @@
 0.0.0.0 api.onesignal.com
 0.0.0.0 customer.io
 0.0.0.0 dai.google.com
+0.0.0.0 a.clarity.ms
+0.0.0.0 scripts.clarity.ms
+0.0.0.0 adobedc.demdex.net
+0.0.0.0 assets.adobedtm.com
+0.0.0.0 sr-client-cfg.amplitude.com
+0.0.0.0 sr-client-cfg.eu.amplitude.com
+0.0.0.0 plausible.io
+0.0.0.0 cdn.matomo.cloud
+0.0.0.0 matomo.cloud
+
+
+
+
 
