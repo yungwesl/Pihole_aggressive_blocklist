@@ -14,7 +14,6 @@
 0.0.0.0 cdn.kargo.com
 0.0.0.0 sync.kargo.com
 0.0.0.0 pangleglobal.com
-0.0.0.0 tagmanager.google.com
 0.0.0.0 analytics.adobe.io
 0.0.0.0 s.clarity.ms
 0.0.0.0 identify.hotjar.com
@@ -50,11 +49,6 @@
 0.0.0.0 cdn.lr-ingest.com
 0.0.0.0 r.lr-ingest.com
 0.0.0.0 mineralt.io
-0.0.0.0 connect.facebook.net
-0.0.0.0 graph.facebook.com
-0.0.0.0 tr.facebook.com
-0.0.0.0 graph.instagram.com
-0.0.0.0 i.instagram.com
 0.0.0.0 ads-api.x.com
 0.0.0.0 analytics.x.com
 0.0.0.0 ads.x.com
