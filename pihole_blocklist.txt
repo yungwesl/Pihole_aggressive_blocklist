@@ -118,8 +118,5 @@
 0.0.0.0 plausible.io
 0.0.0.0 cdn.matomo.cloud
 0.0.0.0 matomo.cloud
-
-
-
-
-
+0.0.0.0 prod.uidapi.com
+0.0.0.0 ssl.p.jwpcdn.com
